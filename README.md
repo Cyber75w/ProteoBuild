@@ -8,14 +8,20 @@
 
 <p align="center"><strong>Single-file HTML · No build step · GitHub Pages ready</strong></p>
 
-## Interface previews
+## Screenshots
 
-These original vector illustrations are based on the app's implemented screens. They are previews, not captured screenshots or scientific models.
+Real screenshots from the app show the overview, sequence editor, secondary structure lesson, 3D teaching model, and stability lab.
+
+<p align="center"><img src="assets/screenshots/overview.png" alt="ProteoBuild overview with four learning modules and scientific scope note" width="100%"></p>
+
+<p align="center"><img src="assets/screenshots/sequence-editor.png" alt="Amino acid sequence editor and curated clinical mutation explorer" width="62%"></p>
 
 <p align="center">
-  <img src="assets/sequence-lab-preview.svg" alt="Illustrated preview of the sequence editor, clinical mutation explorer, and sequence analysis interface" width="49%">
-  <img src="assets/structure-lab-preview.svg" alt="Illustrated preview of the conceptual structure lesson and stability lab interface" width="49%">
+  <img src="assets/screenshots/secondary-structure.png" alt="Conceptual alpha helix and beta sheet lesson" width="48%">
+  <img src="assets/screenshots/folding-model.png" alt="Idealized protein folding teaching animation" width="48%">
 </p>
+
+<p align="center"><img src="assets/screenshots/stability-lab.png" alt="Illustrative temperature, pH, salt, and stability controls" width="62%"></p>
 
 ## Features
 
@@ -54,4 +60,4 @@ The interface uses native buttons, inputs, visible focus styling, responsive lay
 
 ## License
 
-No license is included because the source file does not identify its copyright holder or licensing terms. Before publishing, confirm that you own the code and included content or have permission to distribute them. If you hold those rights and want a permissive license, MIT is a straightforward option; add the chosen license only after confirming ownership and intent.
+This repository is distributed under the MIT License; see [`LICENSE`](LICENSE). The bundled page also loads 3Dmol.js and Google Fonts from their respective providers, as described above.
