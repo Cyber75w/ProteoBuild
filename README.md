@@ -1,6 +1,21 @@
-# ProteoBuild
+<p align="center">
+  <img src="assets/proteobuild-logo.svg" alt="ProteoBuild — protein learning and structure explorer" width="420">
+</p>
 
-ProteoBuild is a browser based learning tool for exploring amino acid sequences, protein structure concepts, selected disease associated variants, and simplified environmental stability concepts. It is delivered as a single self contained HTML page.
+<h1 align="center">From sequence to structure.</h1>
+
+<p align="center">An interactive, browser based guide to amino acids, protein structure concepts, selected clinical variants, and stability ideas.</p>
+
+<p align="center"><strong>Single-file HTML · No build step · GitHub Pages ready</strong></p>
+
+## Interface previews
+
+These original vector illustrations are based on the app's implemented screens. They are previews, not captured screenshots or scientific models.
+
+<p align="center">
+  <img src="assets/sequence-lab-preview.svg" alt="Illustrated preview of the sequence editor, clinical mutation explorer, and sequence analysis interface" width="49%">
+  <img src="assets/structure-lab-preview.svg" alt="Illustrated preview of the conceptual structure lesson and stability lab interface" width="49%">
+</p>
 
 ## Features
 

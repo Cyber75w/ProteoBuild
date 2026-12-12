@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ProteoBuild — learn protein structure</title>
+<link rel="icon" href="assets/proteobuild-mark.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fbfbf8;--sf:#fff;--alt:#f4f3ed;--ink:#222522;--mut:#6e7068;--line:#e6e6df;--ac:#b96f47;--pe:#f1a783;--li:#c9b3e5;--mi:#acd4bf;--ye:#e8cc72;--h:#e0a07a;--p:#8fc3aa;--a:#d9625e;--b:#6b8fd6;--s:#ad96c7;--btn:#282b27;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -11,7 +12,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "DM Sans",system-ui,sans-serif}
 .app{display:grid;grid-template-columns:230px 1fr;min-height:100vh}
 aside{position:sticky;top:env(safe-area-inset-top,0px);height:100vh;border-right:1px solid var(--line);background:var(--sf);padding:20px 14px;display:flex;flex-direction:column;gap:6px}
-.brand{font-weight:700;font-size:19px;letter-spacing:-.4px;cursor:pointer;padding:0 8px 12px}.brand i{color:var(--ac);font-style:normal}
+.brand{font-weight:700;font-size:19px;letter-spacing:-.4px;cursor:pointer;padding:0 8px 12px;display:flex;align-items:center;gap:8px}.brand img{width:30px;height:30px;flex:none}.brand i{color:var(--ac);font-style:normal}
 .lab{font:500 11px "DM Mono",monospace;letter-spacing:.08em;color:var(--mut);padding:6px 8px}
 .nv{font:inherit;text-align:left;border:0;background:none;color:var(--mut);padding:9px 10px;border-radius:10px;cursor:pointer;display:flex;gap:10px;align-items:center}
 .nv:hover{background:var(--alt)}.nv.on{background:var(--alt);color:var(--ink);font-weight:600}.nv b{font:500 11px "DM Mono",monospace}.nv .ck{margin-left:auto;color:var(--ac);opacity:0}.nv.done .ck{opacity:1}
@@ -63,7 +64,7 @@ h1{font-size:clamp(34px,5.4vw,50px);line-height:1.04;letter-spacing:-.9px;margin
 @media(max-width:520px){main{padding:20px 14px 40px}.pn{padding:15px;border-radius:15px}.clinical-card{min-height:72px}.g4{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){.btn,.tb,.tile,.clinical-card{transition:none}}
 </style></head><body><div class="app">
-<aside><div class="brand" onclick="go('home')">proteo<i>build</i></div><div class="lab">LEARNING PATH</div><div id="nav"></div>
+<aside><div class="brand" onclick="go('home')"><img src="assets/proteobuild-mark.svg" alt="">proteo<i>build</i></div><div class="lab">LEARNING PATH</div><div id="nav"></div>
 <div class="pg"><div class="lab" style="padding:0;display:flex;justify-content:space-between"><span>PROGRESS</span><b id="pt">0 / 4</b></div><div class="trk"><span id="pb"></span></div><button class="tb" id="th" title="Switch light or dark theme">☾ Theme</button></div></aside>
 <main>
 <section id="home"><h1>From sequence<br>to <em>structure.</em></h1>
